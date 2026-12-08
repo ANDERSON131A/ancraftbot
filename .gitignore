@@ -1,0 +1,54 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Build output
+dist/
+build/
+
+# Other files
+.DS_Store
+
+# 運行期資料(生產資料與狀態資料所在)
+tempjson/
+
+# 生產資料複本(備份輸出)
+backups/
+
+# 機密與憑證(版控只收 .env.example 模板)
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# OS / 編輯器雜訊
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+__pycache__/
+
+# 插件(git 外:外服整合不進版控)
+/plugins/
+
+# 舊專案的原始碼封存(僅供對照需求,不是這個 repo 的程式碼,也不進版控)
+/ancraft-bot-complete-project.zip
+
+# ffmpeg 的可攜二進位(自備;路徑以 FFMPEG_PATH 指定,預設 ./ffmpeg/)
+/ffmpeg/
+
+# 內核套件的本機打包產物(sh sync-core.sh 產生;內核發佈後改以版號依賴)
+/vendor/
+
+# 本機工具的工作階段產物
+/.zcode/plans/

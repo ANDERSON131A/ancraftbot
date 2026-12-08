@@ -1,0 +1,22 @@
+{
+  "name": "bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "up70 內核的外部平台接入層(Discord 先行,其餘平台陸續擴充)",
+  "type": "module",
+  "main": "index.mjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node --test test/",
+    "sync-core": "sh sync-core.sh"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "discord.js": "^14",
+    "sodium-native": "^5.2.2",
+    "up70": "file:vendor/up70-1.0.0.tgz"
+  }
+}

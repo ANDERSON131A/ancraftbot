@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>社群機器人 · 主控台</title>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#/"><img src="/icon.svg" alt="" width="22" height="22">社群機器人 <span class="brand-sub">主控台</span></a>
+        <nav id="nav" class="nav" aria-label="主選單"></nav>
+        <div class="topbar-right">
+            <span id="guild-picker" class="guild-picker"></span>
+            <button id="logout" class="btn btn-ghost" type="button" hidden>登出</button>
+        </div>
+    </header>
+    <main id="app" class="app"></main>
+    <dialog id="dialog" class="dialog"></dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/app.js"></script>
+</body>
+</html>

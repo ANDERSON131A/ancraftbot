@@ -1,0 +1,10 @@
+# Auto detect text files and perform LF normalization(工作樹一律 LF:測試與工具的慣例)
+* text=auto
+*.sh text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.svg text eol=lf
